@@ -31,12 +31,12 @@ query = "Which services are affected by the payments table failure?"
 
 PROVIDER = "ollama"  # "ollama" or "anthropic"
 
-LLM_MODELS = {"ollama": "qwen3.6:27b", "anthropic": "claude-haiku-5-5"}
+LLM_MODELS = {"ollama": "qwen3.8:27b", "anthropic": "claude-haiku-5-5"}
 
 
 load_dotenv()  # ANTHROPIC_API_KEY, OLLAMA_BASE_URL, OLLAMA_EMBED_MODEL from .env
 
-OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
+OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://10.0.0.100:11434")
 
 # ---------------------------------------------------------------- toy corpus
 DOCS = {
